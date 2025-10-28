@@ -1,0 +1,153 @@
+# ============================================
+# Git Version Control for CVPRLLMDet Project
+# ============================================
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# PyCharm
+.idea/
+
+# VSCode
+.vscode/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ============================================
+# Large Files and Model Weights
+# ============================================
+
+# Model checkpoints (too large for git)
+checkpoints/
+*.pth
+*.ckpt
+*.pt
+*.safetensors
+*.bin
+
+# Pretrained models and weights
+huggingface/*/
+!huggingface/README.md
+# Only keep directory structure, not actual model files
+
+# ============================================
+# Data
+# ============================================
+
+# Large datasets
+grounding_data/
+data/
+datasets/
+*.tar
+*.tar.gz
+*.zip
+*.h5
+*.hdf5
+
+# COCO/LVIS annotations (large JSON files)
+*.json.gz
+
+# ============================================
+# Training and Outputs
+# ============================================
+
+# Training outputs
+work_dirs/
+outputs/
+runs/
+wandb/
+logs/
+*.log
+
+# Experiment results
+results/
+experiments/
+
+# Tensorboard
+events.out.tfevents.*
+
+# ============================================
+# LLMDet Subdirectory
+# ============================================
+
+# LLMDet has its own git repo, exclude its .git
+LLMDet/.git/
+LLMDet/.gitignore
+
+# But track any modifications to LLMDet configs
+!LLMDet/configs/*.py
+!LLMDet/*.sh
+!LLMDet/*.md
+
+# ============================================
+# Conda Environment
+# ============================================
+
+# Conda environment files (optional - uncomment if you want to track)
+# !environment.yml
+# !requirements.txt
+
+# ============================================
+# Misc
+# ============================================
+
+# Backup files
+*.bak
+*.swp
+*.swo
+*~.nib
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Claude Code
+.claude/
+
+# Private notes and configs
+private/
+*.private
+
+# Test outputs
+test_output/
+demo_output/
