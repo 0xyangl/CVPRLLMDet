@@ -1,0 +1,4 @@
+[submodule "LLMDet"]
+	path = LLMDet
+	url = git@github.com:0xyangl/LLMDet.git
+	branch = custom-modifications
